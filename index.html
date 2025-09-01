@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="calcu.css">
+</head>
+
+<body>
+    <!-- <div class="container">
+ <label for="">i<input type="text"  id="in" ><br><br></label>
+<button onclick="ds('1')">1</button>
+<button onclick="ds('2')">2</button>
+<button onclick="ds('3')">3</button>
+<button onclick="ds('4')">4</button>
+<button onclick="ds('+')">+</button>
+<button onclick="eq()">=</button>
+<button onclick="del()">del</button>
+<button onclick="clr()">clr</button>
+
+<script>
+a=''
+out=document.getElementById("in")
+function ds(n){
+    a+=n
+    out.value=a;
+}
+function eq(n){
+    out.value=eval(a);
+}
+function del(){
+    out.value=out.value.slice(0,-1);
+}
+function clr(){
+    out.value=out.value.slice(-1,0);
+}
+</script>
+</div>  -->
+    <div class="container">
+        <div class="border">
+            <div class="inp">
+                <form action="">
+                    <input type="text" id="box"  value="0" readonly>
+
+
+                    <div class="butt">
+                        <input type="button" value="AC" class="f" onclick="clr()">
+                        <input type="button" value="DEL" class="f" onclick="del()">
+                        <input type="button" value="%" class="f" onclick="bt('%')"> 
+                        <input type="button" value="/" class="f" onclick="bt('/')"> 
+                        <!-- <input type="button" value="+" class="f"> 
+                       
+                        <input type="button" value="*" class="f"> 
+                        <input type="button" value="" class="f">  -->
+
+                        <input type="button" value="7" class="f" onclick="bt('7')">
+                        <input type="button" value="8" class="f" onclick="bt('8')">
+                        <input type="button" value="9" class="f" onclick="bt('9')">
+                        <input type="button" value="*" class="f" onclick="bt('*')"> 
+                        <input type="button" value="4" class="f" onclick="bt('4')">
+                        <input type="button" value="5" class="f" onclick="bt('5')">
+                        <input type="button" value="6" class="f" onclick="bt('6')" >
+                        <input type="button" value="-" class="f" onclick="bt('-')"> 
+                        <input type="button" value="1" class="f" onclick="bt('1')">
+                        <input type="button" value="2" class="f" onclick="bt('2')">
+                        <input type="button" value="3" class="f" onclick="bt('3')">
+                        <input type="button" value="+" class="f" onclick="bt('+')"> 
+                        <input type="button" value="0" class="f" onclick="bt('0')">
+                        <input type="button" value="00" class="f" onclick="bt('00')">
+                        <input type="button" value="." class="f" onclick="bt('.')">
+                        <input type="button" value="=" class="f" onclick="eq()">
+
+
+
+                    </div>
+                </form>
+            </div>
+        </div>
+
+    </div>
+    <script>
+a=''
+out=document.getElementById("box")
+function bt(n){
+    a+=n
+    out.value=a;
+
+}
+
+function eq(n){
+    try{out.value=eval(a);
+    a=out.value;
+    }
+    catch{
+        out.value="error";
+        a="";
+    }
+
+}
+function clr(){
+    a=''
+    out.value="0";
+
+}
+function del(){
+    out.value=out.value.slice(0,-1);
+}
+
+    </script>
+
+</body>
+
+</html>
